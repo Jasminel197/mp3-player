@@ -1,7 +1,7 @@
 def mp3_player():
     playlist = [
     {
-        "name": "Clair de Lune",
+        "file name": "Clair de Lune.mp3",
     },
     {
         "name": "Song2"
@@ -10,11 +10,12 @@ def mp3_player():
         "name": "Song3"
     }
 ]
-
+    
     import pygame
-    pygame.mixer.music.load("Clair de Lune.mp3")
-    pygame.mixer.music.play("Clair de Lune.mp3")
-
+    pygame.init()
+    pygame.mixer.init()
+    pygame.mixer.music.load(playlist[0]["file name"])
+    pygame.mixer.music.play()
 mp3_player()
 
   
